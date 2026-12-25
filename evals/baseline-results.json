@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "kind": "pilot-feasibility",
+  "status": "blocked-live-evidence",
+  "inputProvenance": "checked-in synthetic MIT-licensed P0.11a histories",
+  "offline": {
+    "historiesExercised": 10,
+    "model": "neutral fake response; plumbing only",
+    "qualityClaim": false,
+    "cases": [
+      "initial-publication",
+      "fix-assessment",
+      "validated-publication-restart",
+      "same-head-manual",
+      "unchanged-tree-no-call",
+      "fork-approval-gate",
+      "thirteen-round-journal",
+      "deleted-journal-refusal"
+    ]
+  },
+  "live": {
+    "strictSchemaCall": null,
+    "sandboxPublication": null,
+    "actionsEventPolicy": null,
+    "forkApproval": null,
+    "findings": null,
+    "omissions": null,
+    "latencyMs": null,
+    "totalCostUsd": null,
+    "cachedInputTokens": null,
+    "cacheAgeSeconds": null
+  },
+  "openAcceptance": [
+    "live provider credential and verified synthetic sandbox",
+    "actual Actions event and fork approval",
+    "independently scored pilot histories",
+    "dismissal and coverage-ledger truncation",
+    "complete R12-to-R13 history"
+  ],
+  "suggestedPerPrBudgetUsd": 1,
+  "productionContractFreezePermitted": false
+}
